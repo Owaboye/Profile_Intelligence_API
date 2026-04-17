@@ -241,7 +241,7 @@ This project can be deployed on:
 ## Submission Details
 
 * API Base URL: https://your-app-domain.com
-* GitHub Repo: https://github.com/YOUR_USERNAME/YOUR_REPO
+* GitHub Repo: [https://github.com/Owaboye/Profile_Intelligence_API.git](https://github.com/Owaboye/Profile_Intelligence_API.git)
 
 ---
 
