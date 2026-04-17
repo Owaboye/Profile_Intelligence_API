@@ -53,7 +53,7 @@ src/
 ## Setup Instructions
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/Owaboye/Profile_Intelligence_API.git
 cd YOUR_REPO
 ```
 ### 2. Install Dependencies
