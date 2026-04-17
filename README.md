@@ -65,7 +65,7 @@ npm install
 ### 3. Start Server
 
 ```bash
-node src/index.js
+node index.js
 ```
 
 Server runs on:
