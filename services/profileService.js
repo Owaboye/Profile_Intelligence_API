@@ -1,6 +1,6 @@
 const { default: axios } = require('axios');
 const { v7: uuidv7 } = require('uuid');
-const db = require("../db/db");
+
 const repo = require("../database/profileRepo");
 
 
