@@ -1,6 +1,6 @@
 # Backend Wizards — Stage 1
 
-## Profile Intelligence API
+# Profile Intelligence API
 
 A RESTful API that builds and stores enriched user profiles by integrating multiple external data sources. The system processes a given name, derives demographic insights, persists the result, and exposes endpoints for retrieval, filtering, and deletion.
 
